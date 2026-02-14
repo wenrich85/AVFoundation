@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  VideoCameraApp
-//
-//  Created by Arturo Martinez on 2/5/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
